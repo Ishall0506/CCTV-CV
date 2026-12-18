@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.streamlit/secrets.toml
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.pth
